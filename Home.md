@@ -1,0 +1,7 @@
+Welcome to the PSG-Management wiki!
+
+
+git push https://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@github.com/pepavlichenko/localTestNewRepo.git
+
+My token:
+11BWAK4DI0XGYRH85nIngl_oAhapv6J4tjTQi4XdF8JmXZw3lLnSyrJZ1hiz84fJxY3LR3DSKOFcCMronA
