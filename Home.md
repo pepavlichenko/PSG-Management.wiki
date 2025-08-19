@@ -1,7 +1,8 @@
 Welcome to the PSG-Management wiki!
 
 
-git push https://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@github.com/pepavlichenko/localTestNewRepo.git
+Push commit ot origin: 
+git push https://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@github.com/pepavlichenko/PSG-Management.git
 
-My token:
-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
+My public token for all repositories:
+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
